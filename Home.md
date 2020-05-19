@@ -15,5 +15,10 @@ CATÁLOGO> Dependiendo de tus gustos personales, damos las mejores y más variad
 **Funciones implementadas**
 
 Nuestro programa consta de 5 funciones.
-En primer lugar,  
+En primer lugar, la función _banner_, que genera el dibujo de nuestra compañía.
+La siguiente, la función _espacios_ que se utiliza en la hora del registro para cambiar los espacios introducidos en nombre y apellidos y población, por el carácter "_" con el objetivo de facilitar el uso de ficheros.
+A continuación, tenemos una tercera llamada _reservas_, que utilizando la estructura de coches en la que se dispone del stock y el número de reservas vigentes con su comprador correspondiente. Esta función selecciona el coche elegido por el usuario (el cual se encuentra en el fichero de stock) lo hace pasar al fichero de reservas junto con el nombre del usuario que ha hecho dicha reserva. Además en futuras entradas al programa podrán verse las propias reservas realizadas.
+La función de _correovalido_, devuelve el número de caracteres iguales (elegidos) que hay en una cadena. Se utiliza para comprobar los requisitos impuestos para el registro. 
+La última, _contravalida_, es básicamente igual que la anterior, pero detecta los caracteres en un intervalo para que la contraseña introducida por el usuario cumpla los requisitos impuestos (una mayúscula, un número y estar compuesta por más de 5 caracteres).
+
 
